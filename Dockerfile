@@ -11,7 +11,8 @@ RUN apt-get update && \
     libx11-6 \
     wget \
     curl \
-    unzip
+    unzip \
+    tabix
 RUN apt-get clean && rm -rf /var/lib/apt/lists/*
 
 
